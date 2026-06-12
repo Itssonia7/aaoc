@@ -1,0 +1,5 @@
+Exam: GATE Computer Science - Algorithms Mock Test
+Score: 78/100
+Date: 2026-06-12
+Status: Passed
+Comments: Excellent speed, minor topic gaps in Graph Theory and Dynamic Programming.
